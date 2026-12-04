@@ -1,4 +1,4 @@
-{"prefix":"wordpress","lastModified":1795283757,"icons":{
+{"prefix":"wordpress","lastModified":1796366072,"icons":{
 "accordion":{"body":"<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" d=\"M4.755 10.5L7 8L4.755 5.5m0 13L7 16l-2.245-2.5M10 8h10m-10 8h10\"/>"},
 "accordion-heading":{"body":"<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" d=\"M4.755 14.5L7 12L4.755 9.5M10 12h10\"/>"},
 "accordion-item":{"body":"<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" d=\"M4.755 10.5L7 8L4.755 5.5M10 12h9.5M10 16h9.5M10 8h9.5\"/>"},
@@ -224,7 +224,7 @@
 "playlist":{"body":"<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M15 10h5m-5 5h5\"/><path fill=\"currentColor\" d=\"M11.25 16.5a2.75 2.75 0 1 1-5.5 0a2.75 2.75 0 0 1 5.5 0\" stroke=\"none\"/><path d=\"M8.5 19.25a2.75 2.75 0 1 0 0-5.5a2.75 2.75 0 0 0 0 5.5Zm0 0c2.987 0 3.25-2.75 3.25-4.112V8c0-3.09 2.65-2.997 4.25-2.998\"/></g>"},
 "playlist-track":{"body":"<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path fill=\"currentColor\" d=\"M16.25 13.5v-3l2 1.5z\"/><path fill=\"currentColor\" d=\"M11.25 16.5a2.75 2.75 0 1 1-5.5 0a2.75 2.75 0 0 1 5.5 0\" stroke=\"none\"/><path d=\"M8.5 19.25a2.75 2.75 0 1 0 0-5.5a2.75 2.75 0 0 0 0 5.5Zm0 0c2.987 0 3.25-2.75 3.25-4.112V8c0-3.09 2.65-2.997 4.25-2.998\"/></g>"},
 "plugins":{"body":"<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" d=\"M15.4 11.571L12.217 8.39l-1.944-1.944L7.677 9.04a2 2 0 0 0-.586 1.414v3a1 1 0 0 1-.293.707l-1.652 1.652a.5.5 0 0 0 0 .707l2.122 2.121a.5.5 0 0 0 .707 0l1.652-1.651a1 1 0 0 1 .707-.293h3a2 2 0 0 0 1.414-.586l2.596-2.596zM12.217 8.39l3.89-3.889m-.707 7.071l3.889-3.889\"/>"},
-"plus":{"body":"<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" d=\"M12 18V6m6 6H6\"/>"},
+"plus":{"body":"<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"square\" stroke-width=\"1.5\" d=\"M12 18V6m6 6H6\"/>"},
 "plus-circle":{"body":"<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M8.25 12H12m0 0h3.75M12 12V8.25M12 12v3.75\"/><path stroke-linejoin=\"round\" d=\"M12 19.25a7.25 7.25 0 1 0 0-14.5a7.25 7.25 0 0 0 0 14.5Z\"/></g>"},
 "plus-circle-filled":{"body":"<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path stroke-linejoin=\"round\" d=\"M12 19.25a7.25 7.25 0 1 0 0-14.5a7.25 7.25 0 0 0 0 14.5Z\"/><path fill=\"currentColor\" d=\"M12 4.75a7.25 7.25 0 1 1 0 14.5a7.25 7.25 0 0 1 0-14.5m-.75 3.5v3h-3v1.5h3v3h1.5v-3h3v-1.5h-3v-3z\" stroke=\"none\"/></g>","hidden":true},
 "position-center":{"body":"<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M5 4.75h14M5 19.25h14\"/><path fill=\"currentColor\" d=\"M7 9h10v6H7z\" stroke=\"none\"/></g>"},
